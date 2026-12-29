@@ -1,6 +1,6 @@
-# Horizon Libre — packs
+# No Lift — packs
 
-Voitures et cartes supplémentaires du jeu [Horizon Libre](https://cornazylias6-ui.github.io/horizon-libre/).
+Voitures et cartes supplémentaires du jeu [No Lift](https://cornazylias6-ui.github.io/horizon-libre/).
 Le jeu vient chercher ses fichiers ici : ne pas supprimer ce dépôt ni la branche `gh-pages`.
 
 Contenu : `cars/` modèles détaillés, `img/hd/` façades de Paris et des tours, `img/ciel/` ciels en 6K, `musique/` les six stations de la radio. Modèles sous licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), allégés et réorganisés pour le jeu :
